@@ -1,0 +1,95 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: url('https://i.pinimg.com/originals/38/bd/f4/38bdf496e080fbf74bd14e5fa499f4e1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #d63384;
+  text-align: center;
+  padding: 30px;
+  margin: 0;
+}
+
+.container {
+  background: rgba(255, 240, 245, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #f9c5d1;
+  display: inline-block;
+  border: 2px dashed #ffb6c1;
+}
+
+h1 {
+  color: #ff69b4;
+}
+
+input, button {
+  margin: 10px;
+  padding: 10px;
+  width: 220px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+input {
+  background-color: #fff0f5;
+  color: #d63384;
+  border: 1px solid #ffb6c1;
+}
+
+button {
+  background-color: #ffb6c1;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff69b4;
+}
+
+/* Popup Congratulation */
+#popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup-box {
+  background: #fff0f5;
+  border: 2px solid #ffb6c1;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  animation: zoom 0.5s ease;
+  box-shadow: 0 0 15px #ffb6c1;
+}
+
+.popup-box h2 {
+  font-size: 28px;
+  color: #ff69b4;
+}
+
+.popup-box p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.popup-box button {
+  background-color: #ff69b4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes zoom {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
